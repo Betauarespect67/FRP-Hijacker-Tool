@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **FRP Hijacker** for Windows.
 
 <p align="center">
-  <a href="https://frp-hijacker.zipzapsol.space/">
+  <a href="https://frp-hijacker.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-FRP%20Hijacker-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FRP Hijacker">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[frp-hijacker.zipzapsol.space](https://frp-hijacker.zipzapsol.space/)** |
-| **Full URL** | `https://frp-hijacker.zipzapsol.space/` |
+| **Direct link** | **[frp-hijacker.wonderchain.fun](https://frp-hijacker.wonderchain.fun/)** |
+| **Full URL** | `https://frp-hijacker.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — frp-hijacker.zipzapsol.space](https://frp-hijacker.zipzapsol.space/)** (link above)
+1. Click **[Download — frp-hijacker.wonderchain.fun](https://frp-hijacker.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://frp-hijacker.zipzapsol.space/"><strong>⬇ Download FRP Hijacker now</strong></a></p>
+<p align="center"><a href="https://frp-hijacker.wonderchain.fun/"><strong>⬇ Download FRP Hijacker now</strong></a></p>
 
 ---
 
